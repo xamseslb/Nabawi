@@ -30,6 +30,13 @@ const STORIES = [
     category: 'Society'
   },
   { 
+    id: 'ch4-lineage', 
+    title: 'LINEAGE & FAMILY', 
+    desc: 'Discover the noble roots of the Prophet (ﷺ), the legacy of Hashim, and the rediscovery of the lost Zamzam well.', 
+    image: require('../../assets/chapters/anime/anime_golden_family_tree_1774385629921.png'),
+    category: 'Ancestry'
+  },
+  { 
     id: '1', 
     title: 'THE YEAR OF THE ELEPHANT', 
     desc: 'The year the elephant army marched toward Mecca, and the miracle that saved the sacred Kaaba.', 

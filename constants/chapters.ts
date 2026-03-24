@@ -332,6 +332,102 @@ export const chapters: Chapter[] = [
     ]
   },
   {
+    id: 'ch4-lineage',
+    chapterNumber: 4,
+    title: 'Lineage & Family',
+    titleEn: 'Lineage & Family of the Prophet (ﷺ)',
+    titleAr: 'النسب والأسرة',
+    description: 'Oppdag de noble røttene til Profeten (ﷺ), historien om Hashim, Abdul-Muttalib og gjenoppdagelsen av den tapte Zamzam-brønnen.',
+    descriptionEn: 'Discover the noble lineage, the legacy of Hashim, Abdul-Muttalib, and the rediscovery of the lost Zamzam well.',
+    estimatedMinutes: 5,
+    hijriYear: 'Pre-Islam',
+    gregorianYear: 'Ca. 450-570 A.D.',
+    coverColor: '#A0522D',
+    source: 'The Sealed Nectar',
+    pages: [
+      {
+        id: 'p1',
+        pageNumber: 1,
+        text: 'The lineage of Prophet Muhammad (peace be upon him) is a golden chain of nobility, recognized universally by historians and genealogists. It traces back meticulously from his father \'Abdullah, to \'Abdul-Muttalib, Hashim, \'Abd Munaf, Qusai, and all the way back to \'Adnan. Beyond \'Adnan, the noble ancestry reaches back to Prophet Ishmael, the son of Prophet Abraham (peace be upon them), placing the Prophet\'s roots deep within the holiest of prophetic traditions.',
+        image: require('../assets/chapters/anime/anime_golden_family_tree_1774385629921.png'),
+        source: 'The Sealed Nectar - The Lineage and Family of Muhammad (ﷺ) | [Ibn Hisham 1/1,2]',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      },
+      {
+        id: 'p2',
+        pageNumber: 2,
+        text: 'The Prophet\'s great-grandfather, Hashim bin \'Abd Munaf, was a man of immense wealth and profound honesty. He assumed the supreme honor of providing food and sweetened water from the Makkan wells to the pilgrims of the Kaaba, as the ancient Zamzam well still lay hidden beneath the sand. A true pioneer, Hashim was the very first to establish the incredibly vital Quraish trade caravans—the legendary journeys of summer and winter to Syria and Yemen—bringing vast prosperity to Makkah.',
+        image: require('../assets/chapters/anime/anime_hashim_trade_caravan_1774385664740.png'),
+        source: 'The Sealed Nectar - The Prophetic Family | [Ibn Hisham 1/137]',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      },
+      {
+        id: 'p3',
+        pageNumber: 3,
+        text: 'During a trade journey to Syria, Hashim married Salma from the tribe of Najjar in Madinah. He continued his journey but tragically died in Palestine before his son was born. Salma gave birth to a boy with a distinctive streak of white hair, naming him Shaiba. He was raised in Madinah, his noble Makkan identity completely hidden from his father\'s powerful family for years.',
+        image: require('../assets/chapters/anime/anime_madinah_courtyard_moonlight_1774385683472.png'),
+        source: 'The Sealed Nectar - The Prophetic Family | [Ibn Hisham 1/137]',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      },
+      {
+        id: 'p4',
+        pageNumber: 4,
+        text: 'When Hashim\'s brother, Al-Muttalib, finally discovered his lost nephew, he rode to Madinah to reclaim him. Weeping as he embraced the boy, Al-Muttalib brought him back to Makkah. The city\'s residents, seeing the boy riding behind the chief, mistakenly thought he was a newly purchased slave, shouting, "Look, it is \'Abdul-Muttalib!" (The slave of Muttalib). The name stuck forever, completely replacing his birth name, Shaiba.',
+        image: require('../assets/chapters/anime/anime_abdul_muttalib_desert_return_1774385812382.png'),
+        source: 'The Sealed Nectar - The Prophetic Family | [Ibn Hisham 1/137,138]',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      },
+      {
+        id: 'p5',
+        pageNumber: 5,
+        text: 'After his uncle\'s death, \'Abdul-Muttalib faced bitter betrayal when his other uncle, Nawfal, usurped his estates. Refused help by the Quraish, the young leader boldly called upon eighty fierce horsemen from his maternal tribe in Madinah. Under the shadow of the Kaaba, they drew their swords, forcing Nawfal to return the stolen rights. Through raw courage and unmatched generosity, \'Abdul-Muttalib quickly rose to become the undisputed, beloved leader of Makkah.',
+        image: require('../assets/chapters/anime/anime_kaaba_shadow_standoff_1774385834959.png'),
+        source: 'The Sealed Nectar - The Prophetic Family | [Ibn Hisham 1/142-147]',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      },
+      {
+        id: 'p6',
+        pageNumber: 6,
+        text: 'Generations earlier, the fleeing Jurhum tribe had completely buried the holy well of Zamzam, erasing it from memory. \'Abdul-Muttalib, however, was chosen for a grand destiny. While sleeping in the sacred precinct, he received a recurring, powerful dream commanding him to dig in a specific spot. Armed with nothing but a pickaxe and the help of his only son at the time, Al-Harith, he began to excavate the hardened, rocky earth in the sanctuary courtyard.',
+        image: require('../assets/chapters/anime/anime_pickaxe_zamzam_night_1774385858039.png'),
+        source: 'The Sealed Nectar - The Prophetic Family',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      },
+      {
+        id: 'p7',
+        pageNumber: 7,
+        text: 'As his pickaxe broke through the final layer, the sweet, life-giving water of Zamzam gushed forth anew, washing over ancient treasures buried centuries ago—two golden deer, iron armors, and priceless swords. Quraish fiercely demanded a share of the well, but \'Abdul-Muttalib stood his ground. He melted the golden deer to plate the doors of the Kaaba, forever establishing his sole, Divinely-granted honor to provide Zamzam water to all future pilgrims.',
+        image: require('../assets/chapters/anime/anime_zamzam_treasure_found_1774385879784.png'),
+        source: 'The Sealed Nectar - The Prophetic Family',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      },
+      {
+        id: 'p8',
+        pageNumber: 8,
+        text: 'Feeling vulnerable with only one son to defend him against the surrounding hostile clans during the Zamzam dispute, \'Abdul-Muttalib made a desperate, solemn vow to Allah: If he were granted ten sons to protect him, he would sacrifice one of them at the Kaaba. Years later, his prayers were answered, and ten strong sons stood by his side. It was time to fulfill his terrifying oath.',
+        image: require('../assets/chapters/anime/anime_ten_sons_vow_1774385900043.png'),
+        source: 'The Sealed Nectar - The Prophetic Family',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      },
+      {
+        id: 'p9',
+        pageNumber: 9,
+        text: '\'Abdul-Muttalib gathered his sons and drew the divination arrows before the idol Hubal. Tragically, the arrow pointed to \'Abdullah—the youngest, smartest, and most beloved of his sons, and the future father of Prophet Muhammad (peace be upon him). Taking a razor, the grief-stricken father brought \'Abdullah to the Kaaba for slaughter, but the shocked Quraish and his weeping brothers physically blocked him, begging him to find a way to ransom the beloved boy.',
+        image: require('../assets/chapters/anime/anime_abdullah_kaaba_sacrifice_1774385925030.png'),
+        source: 'The Sealed Nectar - The Prophetic Family | [Ibn Hisham 1/151-155]',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      },
+      {
+        id: 'p10',
+        pageNumber: 10,
+        text: 'Seeking judgment from a diviner, they were instructed to draw arrows between \'Abdullah and ten camels, adding ten more every time the arrow pointed to the boy. Ten times they drew, and ten times the arrow condemned \'Abdullah. Only when the ransom reached a staggering one hundred camels did the arrow finally spare him. One hundred camels were slaughtered, replacing the boy\'s life. Thus, Prophet Muhammad (peace be upon him) would later famously say, "I am the offspring of the slaughtered two"—referring to Prophet Ishmael and his father, \'Abdullah.',
+        image: require('../assets/chapters/anime/anime_hundred_camels_desert_1774385945583.png'),
+        source: 'The Sealed Nectar - The Prophetic Family | [Ibn Hisham 1/151-155]',
+        sourceLink: 'https://kalamullah.com/sealed-nectar.html'
+      }
+    ]
+  },
+  {
     id: '1', // Ensure index.tsx matches this ID
     chapterNumber: 1,
     title: 'The Year of the Elephant',
